@@ -22,7 +22,7 @@ I build backend systems where correctness under concurrency, efficient data acce
 | :--- | :--- |
 | Languages | Go, TypeScript, JavaScript, Python, Bash |
 | Backend | Node.js, NestJS, Express.js, REST APIs, gRPC, Protocol Buffers |
-| Data | DynamoDB, PostgreSQL, Redis, MySQL, MongoDB, pgvector |
+| Data | DynamoDB, PostgreSQL, Redis, MongoDB, pgvector |
 | Cloud and operations | AWS Lambda, S3, SQS, SNS, CloudWatch, EC2, RDS, Docker, Linux, CI/CD |
 | System design | Event fan-out, idempotency, conditional writes, distributed locks, data modeling, query optimization, multi-tenant isolation |
 | Applied AI | RAG, BM25, vector embeddings, Reciprocal Rank Fusion, streaming APIs, LLM integrations |
