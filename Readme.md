@@ -20,14 +20,18 @@ I build backend systems where correctness under concurrency, efficient data acce
 
 | Area | Tools and technologies |
 | :--- | :--- |
-| Languages | Go, TypeScript, JavaScript, Python, Bash |
-| Backend | Node.js, NestJS, Express.js, REST APIs, gRPC, Protocol Buffers |
-| Data | DynamoDB, PostgreSQL, Redis, MongoDB, pgvector |
+| Languages | Go, TypeScript, JavaScript, Bash, Python (basics) |
+| Backend | Node.js, NestJS, Express.js, REST APIs, gRPC and Protocol Buffers (basics) |
+| Data | DynamoDB, PostgreSQL, Redis, pgvector, MongoDB (basics) |
 | Cloud and operations | AWS Lambda, S3, SQS, SNS, CloudWatch, EC2, RDS, Docker, Linux, CI/CD |
 | System design | Event fan-out, idempotency, conditional writes, distributed locks, data modeling, query optimization, multi-tenant isolation |
 | Applied AI | RAG, BM25, vector embeddings, Reciprocal Rank Fusion, streaming APIs, LLM integrations |
 
 ## Selected work
+
+### [Online Examination Portal](https://github.com/akshaymundra/online-exam-portal)
+
+A backend-only personal project for managing exams, questions, users, participation, and results. Built with Node.js, Express, PostgreSQL, and Sequelize. Wrote Jest unit tests with 95% code coverage.
 
 ### [PageLens](https://github.com/akshaymundra/PageLens)
 
